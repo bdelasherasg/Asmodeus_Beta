@@ -1,6 +1,6 @@
 # Asmodeus (beta)
 
-Un mayordomo para su PC con Windows 11: ordena archivos, revisa el equipo y ejecuta comandos con su permiso.
+Un mayordomo para su PC con Windows 10 u 11 de 64 bits: ordena archivos, revisa el equipo y ejecuta comandos con su permiso.
 
 **Descarga:** [Instalar-Asmodeus.exe](https://github.com/bdelasherasg/Asmodeus_Beta/releases/latest/download/Instalar-Asmodeus.exe)
 
