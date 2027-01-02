@@ -4,14 +4,17 @@
 
 **Un agente de inteligencia artificial completo, al servicio de quien no sabe programar.** Vive en su PC con Windows, entiende lo que le pide con palabras normales y hace el trabajo: no solo le explica cómo.
 
-**[Descargar Asmodeus para Windows](https://github.com/bdelasherasg/Asmodeus_Beta/releases/latest/download/Instalar-Asmodeus.exe)**. Gratis, sin cuenta ni tarjeta.
+**[Descargar Asmodeus 1.4.0 para Windows](https://github.com/bdelasherasg/Asmodeus_Beta/releases/download/v1.4.0/Asmodeus-1.4.0.exe)**. Gratis, sin cuenta ni tarjeta.
+
+**¿Ya lo tiene?** Ábralo: le ofrecerá actualizarse con un parche que baja solo lo que cambió. También puede [bajar el parche](https://github.com/bdelasherasg/Asmodeus_Beta/releases/latest/download/Instalar-Asmodeus.exe) y abrirlo usted; sirve para cualquier versión.
 
 ## Tan potente como el cerebro que le ponga
 
 Asmodeus pone las manos: sus archivos, la terminal, el navegador y sus herramientas. El cerebro lo elige usted.
 
-- **Gratis:** viene listo para usar modelos gratuitos. Empieza por el mejor calificado y, si se agota su cuota, el siguiente recibe un resumen y continúa el trabajo.
+- **Gratis:** viene listo para usar modelos gratuitos. Unos hacen el trabajo y los mejores revisan lo difícil. Si uno se agota, otro recibe un resumen y continúa.
 - **A máxima potencia:** conecte su propia clave de Claude, GPT, Gemini, Grok o DeepSeek y trabajará con los mismos modelos que mueven a los grandes asistentes comerciales. Usted paga solo lo que use, directo al proveedor.
+- **Usted elige cuánto gastar:** con un modelo de pago puede pedir Máxima calidad, Equilibrado o Ahorro. En Ahorro, los modelos gratuitos hacen el trabajo y el de pago solo lo revisa. Lo que se delega pasa por servicios gratuitos, y algunos usan lo enviado para mejorar sus modelos.
 
 Cada modelo muestra una nota de 1 a 10, basada en evaluaciones públicas cuando existen, para que sepa qué puede esperar.
 
@@ -20,7 +23,7 @@ Cada modelo muestra una nota de 1 a 10, basada en evaluaciones públicas cuando 
 - **Crear programas, sitios web y automatizaciones** a partir de su descripción, y probarlos en el navegador.
 - **Llevar proyectos completos:** usted conversa con un gestor, que reparte el trabajo en hilos y le consulta solo las decisiones.
 - **Aprender oficios nuevos:** acepta la mayoría de los plugins y conexiones MCP hechos para Claude y Codex. Con ellos puede crear videos, diseñar con un estilo propio o manejar otros programas.
-- **Trabajar con documentos** de Word, Excel y PowerPoint.
+- **Trabajar con documentos** de Word, Excel y PowerPoint, y leer fotos y PDF escaneados en su propio equipo.
 - **Cuidar su PC:** ordena carpetas, averigua qué llena el disco o por qué anda lento, y ejecuta los comandos por usted.
 - **Recordar lo que le importa,** si usted enciende la memoria.
 
