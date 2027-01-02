@@ -4,7 +4,7 @@
 
 **Un agente de inteligencia artificial completo, al servicio de quien no sabe programar.** Vive en su PC con Windows, entiende lo que le pide con palabras normales y hace el trabajo: no solo le explica cómo.
 
-**[Descargar Asmodeus 1.4.0 para Windows](https://github.com/bdelasherasg/Asmodeus_Beta/releases/download/v1.4.0/Asmodeus-1.4.0.exe)**. Gratis, sin cuenta ni tarjeta.
+**[Descargar Asmodeus 1.4.1 para Windows](https://github.com/bdelasherasg/Asmodeus_Beta/releases/download/v1.4.1/Asmodeus-1.4.1.exe)**. Gratis, sin cuenta ni tarjeta.
 
 **¿Ya lo tiene?** Ábralo: le ofrecerá actualizarse con un parche que baja solo lo que cambió. También puede [bajar el parche](https://github.com/bdelasherasg/Asmodeus_Beta/releases/latest/download/Instalar-Asmodeus.exe) y abrirlo usted; sirve para cualquier versión.
 
