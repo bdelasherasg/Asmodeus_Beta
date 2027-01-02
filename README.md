@@ -4,7 +4,7 @@
 
 **Un agente de inteligencia artificial completo, al servicio de quien no sabe programar.** Vive en su PC con Windows, entiende lo que le pide con palabras normales y hace el trabajo: no solo le explica cómo.
 
-**[Descargar Asmodeus 1.4.1 para Windows](https://github.com/bdelasherasg/Asmodeus_Beta/releases/download/v1.4.1/Asmodeus-1.4.1.exe)**. Gratis, sin cuenta ni tarjeta.
+**[Descargar Asmodeus 1.4.1 para Windows](https://github.com/bdelasherasg/Asmodeus_Beta/releases/download/v1.4.1/Asmodeus-1.4.1.exe)**. Gratis, sin cuenta ni tarjeta. Se instala una sola vez: al abrirlo le ofrecerá el parche más reciente.
 
 **¿Ya lo tiene?** Ábralo: le ofrecerá actualizarse con un parche que baja solo lo que cambió. También puede [bajar el parche](https://github.com/bdelasherasg/Asmodeus_Beta/releases/latest/download/Instalar-Asmodeus.exe) y abrirlo usted; sirve para cualquier versión.
 
@@ -12,7 +12,7 @@
 
 Asmodeus pone las manos: sus archivos, la terminal, el navegador y sus herramientas. El cerebro lo elige usted.
 
-- **Gratis:** viene listo para usar modelos gratuitos. Unos hacen el trabajo y los mejores revisan lo difícil. Si uno se agota, otro recibe un resumen y continúa.
+- **Gratis:** viene listo para usar modelos gratuitos. Unos hacen el trabajo y otro revisa lo difícil. Si uno se agota, otro recibe un resumen y continúa.
 - **A máxima potencia:** conecte su propia clave de Claude, GPT, Gemini, Grok o DeepSeek y trabajará con los mismos modelos que mueven a los grandes asistentes comerciales. Usted paga solo lo que use, directo al proveedor.
 - **Usted elige cuánto gastar:** con un modelo de pago puede pedir Máxima calidad, Equilibrado o Ahorro. En Ahorro, los modelos gratuitos hacen el trabajo y el de pago solo lo revisa. Lo que se delega pasa por servicios gratuitos, y algunos usan lo enviado para mejorar sus modelos.
 
